@@ -10,3 +10,5 @@
 | 6  | [Golden](https://www.youtube.com/watch?v=htk6MRjmcnQ) | Huntrix | DAM | LNI |
 | 7  | [Where is Gone?](https://www.youtube.com/watch?v=JxS3kEhO4zk&list=RDJxS3kEhO4zk&start_radio=1) | Fontaines D.C. | DAM | AOO |
 | 8  | [Moonlight Shadow](https://www.youtube.com/watch?v=0tF6nmOhVxE) | Mike Oldfield ft. Maggie Reilly | DAM  | LPM |
+| 9  | [Bohemian Rhapsody](https://www.youtube.com/watch?v=fJ9rUzIMcZQ) | Queen | DAM | EK |
+| 10 | [Once Upon A Drive By](https://www.youtube.com/watch?v=GQPLfzFnWA0) | Boo-Yaa T.R.I.B.E. | DAM | EK |
